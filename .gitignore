@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+.env
+.env.local
+.env.*.local
+
+.DS_Store
+
+.claude/
+tsconfig.tsbuildinfo
